@@ -1,0 +1,50 @@
+{
+  "app": {
+    "executiveOverview": "نظرة عامة تنفيذية",
+    "executiveOverviewSubtitle": "لوحة تحكم استخبارات تسويق في الوقت الفعلي",
+    "winningProductsLab": "مختبر المنتجات الرابحة",
+    "winningProductsLabSubtitle": "اكتشاف الفرص وتسجيل المنتجات المدعوم بالذكاء الاصطناعي",
+    "campaignIntelligence": "استخبارات الحملات",
+    "campaignIntelligenceSubtitle": "تحليل مؤشرات الأداء الآلي وقرارات التحسين",
+    "aiStrategyCenter": "مركز استراتيجية الذكاء الاصطناعي",
+    "aiStrategyCenterSubtitle": "خطة تسويق تم إنشاؤها بواسطة الذكاء الاصطناعي وعناصر التنفيذ اليومية",
+    "predictionSimulator": "محاكي التنبؤ",
+    "predictionSimulatorSubtitle": "محرك توقعات الحملات المدعوم بالتعلم الآلي",
+    "competitorRadar": "رادار المنافسين",
+    "competitorRadarSubtitle": "استخبارات تنافسية في الوقت الفعلي واستراتيجيات مضادة",
+    "learningInsights": "رؤى التعلم",
+    "learningInsightsSubtitle": "قاعدة معرفة الذكاء الاصطناعي — الأنماط، الانتصارات، الإخفاقات، بيانات الجمهور",
+    "executiveOverviewAr": "Executive Overview",
+    "winningProductsLabAr": "Winning Products Lab",
+    "campaignIntelligenceAr": "Campaign Intelligence",
+    "aiStrategyCenterAr": "AI Strategy Center",
+    "predictionSimulatorAr": "Prediction Simulator",
+    "competitorRadarAr": "Competitor Radar",
+    "learningInsightsAr": "Learning Insights"
+  },
+  "layout": {
+    "sidebar": {
+      "executiveOverview": "نظرة عامة تنفيذية",
+      "winningProductsLab": "مختبر المنتجات الرابحة",
+      "campaignIntelligence": "استخبارات الحملات",
+      "aiStrategyCenter": "مركز استراتيجية الذكاء الاصطناعي",
+      "predictionSimulator": "محاكي التنبؤ",
+      "competitorRadar": "رادار المنافسين",
+      "learningInsights": "رؤى التعلم",
+      "marketingIntelligence": "الاستخبارات التسويقية",
+      "aiEngineActive": "المحرك الذكي نشط",
+      "agentsRunning": "5 Agents قيد التشغيل • نموذج v3.2",
+      "intelligenceModules": "وحدات الاستخبارات",
+      "privateEncrypted": "خاص ومشفّر",
+      "systemSettings": "إعدادات النظام"
+    },
+    "header": {
+      "menu": "القائمة",
+      "language": "اللغة"
+    }
+  },
+  "languageSwitcher": {
+    "english": "English",
+    "arabic": "العربية"
+  }
+}

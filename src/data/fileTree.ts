@@ -1,0 +1,148 @@
+import { FileNode } from '../types';
+
+export const initialFileTree: FileNode[] = [
+  {
+    id: '1',
+    name: 'my-vscode-project',
+    type: 'folder',
+    isOpen: true,
+    children: [
+      {
+        id: '1-1',
+        name: '.github',
+        type: 'folder',
+        isOpen: false,
+        children: [
+          {
+            id: '1-1-1',
+            name: 'workflows',
+            type: 'folder',
+            isOpen: false,
+            children: [
+              { id: '1-1-1-1', name: 'ci.yml', type: 'yaml', size: '1.2 KB', modified: 'Jan 12, 2025' },
+              { id: '1-1-1-2', name: 'deploy.yml', type: 'yaml', size: '2.4 KB', modified: 'Jan 14, 2025' },
+            ],
+          },
+        ],
+      },
+      {
+        id: '1-2',
+        name: 'public',
+        type: 'folder',
+        isOpen: false,
+        children: [
+          { id: '1-2-1', name: 'favicon.svg', type: 'svg', size: '512 B', modified: 'Dec 5, 2024' },
+          { id: '1-2-2', name: 'logo.png', type: 'png', size: '18 KB', modified: 'Dec 5, 2024' },
+          { id: '1-2-3', name: 'banner.jpg', type: 'jpg', size: '142 KB', modified: 'Dec 10, 2024' },
+        ],
+      },
+      {
+        id: '1-3',
+        name: 'src',
+        type: 'folder',
+        isOpen: true,
+        children: [
+          {
+            id: '1-3-1',
+            name: 'components',
+            type: 'folder',
+            isOpen: true,
+            children: [
+              {
+                id: '1-3-1-1',
+                name: 'ui',
+                type: 'folder',
+                isOpen: false,
+                children: [
+                  { id: '1-3-1-1-1', name: 'Button.tsx', type: 'tsx', size: '3.1 KB', modified: 'Jan 15, 2025' },
+                  { id: '1-3-1-1-2', name: 'Input.tsx', type: 'tsx', size: '2.7 KB', modified: 'Jan 15, 2025' },
+                  { id: '1-3-1-1-3', name: 'Modal.tsx', type: 'tsx', size: '5.2 KB', modified: 'Jan 16, 2025' },
+                  { id: '1-3-1-1-4', name: 'Card.tsx', type: 'tsx', size: '1.9 KB', modified: 'Jan 16, 2025' },
+                  { id: '1-3-1-1-5', name: 'index.ts', type: 'ts', size: '890 B', modified: 'Jan 16, 2025' },
+                ],
+              },
+              { id: '1-3-1-2', name: 'Header.tsx', type: 'tsx', size: '4.3 KB', modified: 'Jan 17, 2025' },
+              { id: '1-3-1-3', name: 'Sidebar.tsx', type: 'tsx', size: '6.8 KB', modified: 'Jan 17, 2025' },
+              { id: '1-3-1-4', name: 'Footer.tsx', type: 'tsx', size: '2.1 KB', modified: 'Jan 18, 2025' },
+              { id: '1-3-1-5', name: 'Dashboard.tsx', type: 'tsx', size: '9.4 KB', modified: 'Jan 18, 2025' },
+            ],
+          },
+          {
+            id: '1-3-2',
+            name: 'hooks',
+            type: 'folder',
+            isOpen: false,
+            children: [
+              { id: '1-3-2-1', name: 'useAuth.ts', type: 'ts', size: '2.2 KB', modified: 'Jan 10, 2025' },
+              { id: '1-3-2-2', name: 'useFetch.ts', type: 'ts', size: '3.5 KB', modified: 'Jan 11, 2025' },
+              { id: '1-3-2-3', name: 'useLocalStorage.ts', type: 'ts', size: '1.8 KB', modified: 'Jan 12, 2025' },
+              { id: '1-3-2-4', name: 'useTheme.ts', type: 'ts', size: '1.1 KB', modified: 'Jan 12, 2025' },
+            ],
+          },
+          {
+            id: '1-3-3',
+            name: 'pages',
+            type: 'folder',
+            isOpen: false,
+            children: [
+              { id: '1-3-3-1', name: 'Home.tsx', type: 'tsx', size: '5.6 KB', modified: 'Jan 19, 2025' },
+              { id: '1-3-3-2', name: 'About.tsx', type: 'tsx', size: '3.2 KB', modified: 'Jan 19, 2025' },
+              { id: '1-3-3-3', name: 'Dashboard.tsx', type: 'tsx', size: '8.1 KB', modified: 'Jan 20, 2025' },
+              { id: '1-3-3-4', name: 'Settings.tsx', type: 'tsx', size: '7.4 KB', modified: 'Jan 20, 2025' },
+              { id: '1-3-3-5', name: 'NotFound.tsx', type: 'tsx', size: '1.5 KB', modified: 'Jan 21, 2025' },
+            ],
+          },
+          {
+            id: '1-3-4',
+            name: 'utils',
+            type: 'folder',
+            isOpen: false,
+            children: [
+              { id: '1-3-4-1', name: 'api.ts', type: 'ts', size: '4.7 KB', modified: 'Jan 8, 2025' },
+              { id: '1-3-4-2', name: 'helpers.ts', type: 'ts', size: '3.3 KB', modified: 'Jan 9, 2025' },
+              { id: '1-3-4-3', name: 'constants.ts', type: 'ts', size: '2.0 KB', modified: 'Jan 9, 2025' },
+              { id: '1-3-4-4', name: 'format.ts', type: 'ts', size: '1.6 KB', modified: 'Jan 10, 2025' },
+            ],
+          },
+          {
+            id: '1-3-5',
+            name: 'styles',
+            type: 'folder',
+            isOpen: false,
+            children: [
+              { id: '1-3-5-1', name: 'globals.css', type: 'css', size: '4.1 KB', modified: 'Dec 28, 2024' },
+              { id: '1-3-5-2', name: 'variables.css', type: 'css', size: '2.3 KB', modified: 'Dec 28, 2024' },
+              { id: '1-3-5-3', name: 'animations.css', type: 'css', size: '1.9 KB', modified: 'Jan 2, 2025' },
+            ],
+          },
+          { id: '1-3-6', name: 'App.tsx', type: 'tsx', size: '2.8 KB', modified: 'Jan 21, 2025' },
+          { id: '1-3-7', name: 'main.tsx', type: 'tsx', size: '512 B', modified: 'Dec 1, 2024' },
+          { id: '1-3-8', name: 'vite-env.d.ts', type: 'ts', size: '128 B', modified: 'Dec 1, 2024' },
+        ],
+      },
+      {
+        id: '1-4',
+        name: 'tests',
+        type: 'folder',
+        isOpen: false,
+        children: [
+          { id: '1-4-1', name: 'App.test.tsx', type: 'tsx', size: '3.4 KB', modified: 'Jan 18, 2025' },
+          { id: '1-4-2', name: 'Header.test.tsx', type: 'tsx', size: '2.7 KB', modified: 'Jan 19, 2025' },
+          { id: '1-4-3', name: 'utils.test.ts', type: 'ts', size: '4.1 KB', modified: 'Jan 20, 2025' },
+          { id: '1-4-4', name: 'setup.ts', type: 'ts', size: '1.2 KB', modified: 'Dec 15, 2024' },
+        ],
+      },
+      { id: '1-5', name: '.env', type: 'env', size: '256 B', modified: 'Jan 5, 2025' },
+      { id: '1-6', name: '.env.example', type: 'env', size: '256 B', modified: 'Dec 1, 2024' },
+      { id: '1-7', name: '.gitignore', type: 'gitignore', size: '512 B', modified: 'Dec 1, 2024' },
+      { id: '1-8', name: 'index.html', type: 'html', size: '1.1 KB', modified: 'Dec 1, 2024' },
+      { id: '1-9', name: 'package.json', type: 'json', size: '2.4 KB', modified: 'Jan 21, 2025' },
+      { id: '1-10', name: 'package-lock.json', type: 'lock', size: '412 KB', modified: 'Jan 21, 2025' },
+      { id: '1-11', name: 'README.md', type: 'md', size: '5.8 KB', modified: 'Jan 15, 2025' },
+      { id: '1-12', name: 'tsconfig.json', type: 'json', size: '1.2 KB', modified: 'Dec 1, 2024' },
+      { id: '1-13', name: 'vite.config.ts', type: 'ts', size: '1.8 KB', modified: 'Dec 1, 2024' },
+      { id: '1-14', name: 'tailwind.config.js', type: 'js', size: '1.4 KB', modified: 'Dec 5, 2024' },
+      { id: '1-15', name: 'postcss.config.js', type: 'js', size: '384 B', modified: 'Dec 1, 2024' },
+    ],
+  },
+];

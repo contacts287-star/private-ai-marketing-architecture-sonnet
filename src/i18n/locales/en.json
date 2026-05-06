@@ -1,0 +1,50 @@
+{
+  "app": {
+    "executiveOverview": "Executive Overview",
+    "executiveOverviewSubtitle": "Real-time marketing intelligence dashboard",
+    "winningProductsLab": "Winning Products Lab",
+    "winningProductsLabSubtitle": "AI-powered product scoring and opportunity detection",
+    "campaignIntelligence": "Campaign Intelligence",
+    "campaignIntelligenceSubtitle": "Automated KPI analysis and optimization decisions",
+    "aiStrategyCenter": "AI Strategy Center",
+    "aiStrategyCenterSubtitle": "Today's AI-generated marketing plan and action items",
+    "predictionSimulator": "Prediction Simulator",
+    "predictionSimulatorSubtitle": "ML-powered campaign forecasting engine",
+    "competitorRadar": "Competitor Radar",
+    "competitorRadarSubtitle": "Real-time competitive intelligence and counter-strategies",
+    "learningInsights": "Learning Insights",
+    "learningInsightsSubtitle": "AI knowledge base — patterns, wins, failures, audience data",
+    "executiveOverviewAr": "نظرة عامة تنفيذية",
+    "winningProductsLabAr": "مختبر المنتجات الرابحة",
+    "campaignIntelligenceAr": "استخبارات الحملات",
+    "aiStrategyCenterAr": "مركز استراتيجية الذكاء الاصطناعي",
+    "predictionSimulatorAr": "محاكي التنبؤ",
+    "competitorRadarAr": "رادار المنافسين",
+    "learningInsightsAr": "رؤى التعلم"
+  },
+  "layout": {
+    "sidebar": {
+      "executiveOverview": "Executive Overview",
+      "winningProductsLab": "Winning Products Lab",
+      "campaignIntelligence": "Campaign Intelligence",
+      "aiStrategyCenter": "AI Strategy Center",
+      "predictionSimulator": "Prediction Simulator",
+      "competitorRadar": "Competitor Radar",
+      "learningInsights": "Learning Insights",
+      "marketingIntelligence": "Marketing Intelligence",
+      "aiEngineActive": "AI Engine Active",
+      "agentsRunning": "5 agents running • Model v3.2",
+      "intelligenceModules": "Intelligence Modules",
+      "privateEncrypted": "Private & Encrypted",
+      "systemSettings": "System Settings"
+    },
+    "header": {
+      "menu": "Menu",
+      "language": "Language"
+    }
+  },
+  "languageSwitcher": {
+    "english": "English",
+    "arabic": "العربية"
+  }
+}

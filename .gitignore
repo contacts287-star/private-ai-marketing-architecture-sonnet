@@ -1,0 +1,12 @@
+.opencode
+node_modules
+.env
+dist
+coverage
+.claude 
+*.log
+.idea
+.vscode
+.DS_Store
+*.bak
+*.tmp
